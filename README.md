@@ -4,8 +4,8 @@ Aplicación web hecha con **Vue 3 + Vite** para la habilitación de *Desarrollo 
 
 - **Autor:** Sebastián (Ingeniería de Sistemas, UFPSO)
 - **Docente:** José Janer Barbosa León
-- **Repositorio:** `PEGAR_AQUÍ_EL_ENLACE_DE_GITHUB`
-- **Despliegue:** `PEGAR_AQUÍ_EL_ENLACE_DE_NETLIFY_O_GITHUB_PAGES`
+- **Repositorio:** `https://github.com/zebxy/Buscador-Peliculas`
+- **Despliegue:** `https://buscador-peliculas-sebastian.netlify.app`
 
 ## Tecnologías
 
